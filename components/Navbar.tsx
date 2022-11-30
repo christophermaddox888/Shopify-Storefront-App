@@ -1,3 +1,5 @@
+"use client";
+
 import { Disclosure, Menu, Transition } from "@headlessui/react";
 // import Logo from "../components/Logo";
 import clsx from "clsx";

@@ -14,32 +14,16 @@ export default function Footer() {
         © {new Date().getFullYear()} - Super Solar Shop - All rights reserved
       </span>
       <div className="flex flex-row gap-8">
-        <Link
-          href="https://www.facebook.com/supersolarshop"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <Link href="https://www.facebook.com/supersolarshop">
           <FacebookLogo size={24} />
         </Link>
-        <Link
-          href="https://www.instagram.com/supersolarshop"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <Link href="https://www.instagram.com/supersolarshop">
           <InstagramLogo size={24} />
         </Link>
-        <Link
-          href="https://www.twitter.com/supersolarshop"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <Link href="https://www.twitter.com/supersolarshop">
           <TwitterLogo size={24} />
         </Link>
-        <Link
-          href="https://www.github.com/supersolarshop"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <Link href="https://www.github.com/supersolarshop">
           <GithubLogo size={24} />
         </Link>
       </div>
